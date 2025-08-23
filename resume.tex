@@ -1,0 +1,94 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for CV/Resume
+%
+% This template has been downloaded from:
+% https://github.com/posquit0/Awesome-CV
+%
+% Author:
+% Claud D. Park <posquit0.bj@gmail.com>
+% http://www.posquit0.com
+%
+% Template license:
+% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+%
+
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+% A4 paper size by default, use 'letterpaper' for US letter
+% ATS-FRIENDLY VERSION - Optimized for Applicant Tracking Systems
+\documentclass[11pt, a4paper]{awesome-cv}
+
+% Optimize margins for ATS - reduce white space
+\geometry{left=1.0cm, top=0.5cm, right=1.0cm, bottom=1.0cm, footskip=0.3cm}
+
+% Use standard fonts for better ATS compatibility
+\fontdir[fonts/]
+
+% ATS-friendly color scheme - use black text for better parsing
+\colorlet{awesome}{black}
+\colorlet{text}{black}
+\colorlet{darktext}{black}
+\colorlet{graytext}{black}
+\colorlet{lighttext}{black}
+
+% Disable section color highlighting for ATS compatibility
+\setbool{acvSectionColorHighlight}{false}
+
+% Use simple separator for ATS
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION - ATS Optimized
+%-------------------------------------------------------------------------------
+% Remove photo for ATS compatibility
+% \photo[rectangle,edge,right]{./examples/profile}
+
+% Use full name format for ATS
+\name{Virendra}{Patil}
+\position{Research Scientist, Games24x7}
+\address{Bengaluru, Karnataka, India}
+
+% Essential contact information
+\mobile{(+91) 8698602693}
+\email{viren21096@gmail.com}
+\linkedin{virendrapatil}
+
+% Remove quote for ATS - focus on content
+% \quote{``Take care to get what you like or you will be forced to like what you get. - George Bernard Shaw"}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+% Print the header with above personal informations
+% Give optional argument to change alignment(C: center, L: left, R: right)
+\makecvheader[C]
+
+% Print the footer with 3 arguments(<left>, <center>, <right>)
+% Leave any of these blank if they are not needed
+\makecvfooter
+  {\today}
+  {CV~~~·~~~Virendra Patil}
+  {\thepage}
+
+
+%-------------------------------------------------------------------------------
+%	CV/RESUME CONTENT - ATS Optimized Order
+%-------------------------------------------------------------------------------
+% Reorder sections for ATS priority
+\input{resume/summary.tex}
+\input{resume/experience.tex}
+\input{resume/education.tex}
+\input{cv/skills.tex}
+\input{resume/honors.tex}
+\input{resume/writing.tex}
+\input{resume/extracurricular.tex}
+% Remove presentation and committees for resume version
+
+
+%-------------------------------------------------------------------------------
+\end{document}
